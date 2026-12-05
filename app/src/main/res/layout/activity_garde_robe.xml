@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : activity_garde_robe.xml
+ Description : Interface graphique de la garde-robe : filtre (Spinner) + liste (ListView)
+               + bouton d'ajout posé au-dessus de la liste grâce à un FrameLayout
+ Responsable(s) :
+ - EL MACHHABI Wissal
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Filtre par catégorie -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_carte"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/label_filtre"
+            android:textColor="@color/texte_principal" />
+
+        <Spinner
+            android:id="@+id/spFiltre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp"
+        android:textColor="@color/texte_secondaire" />
+
+    <!-- FrameLayout : les vues sont empilées, le bouton "+" est donc au-dessus de la liste -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/lvVetements"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="0dp" />
+
+        <ImageButton
+            android:id="@+id/btnAjouter"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_bouton"
+            android:contentDescription="@string/desc_ajouter"
+            android:src="@drawable/ic_ajouter" />
+    </FrameLayout>
+</LinearLayout>

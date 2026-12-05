@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : item_vetement.xml
+ Description : Une ligne de la liste des vêtements (image + nom + informations)
+ Responsable(s) :
+ - EL MACHHABI Wissal
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_carte"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/imgVetement"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_rond"
+        android:contentDescription="@string/desc_image_vetement"
+        android:padding="10dp"
+        android:src="@drawable/ic_haut" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNomVetement"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texte_principal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvInfosVetement"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/texte_secondaire"
+            android:textSize="13sp" />
+    </LinearLayout>
+</LinearLayout>

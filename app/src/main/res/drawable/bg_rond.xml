@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : bg_rond.xml
+ Description : Forme personnalisée (shape) : cercle rose derrière les images
+ Responsable(s) :
+ - EL OUARDI Salma
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/rose_clair" />
+</shape>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : activity_creation_tenue.xml
+ Description : Interface graphique de création d'une tenue (aperçu dans un FrameLayout,
+               choix des vêtements avec des Spinner, date et heure)
+ Responsable(s) :
+ - EL OUARDI Salma
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Aperçu : FrameLayout = le mot "Aperçu" est posé par-dessus la carte -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_carte"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingTop="32dp"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/imgHaut"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/bg_rond"
+                    android:contentDescription="@string/label_haut"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_haut" />
+
+                <ImageView
+                    android:id="@+id/imgBas"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="16dp"
+                    android:background="@drawable/bg_rond"
+                    android:contentDescription="@string/label_bas"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_bas" />
+
+                <ImageView
+                    android:id="@+id/imgChaussures"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="16dp"
+                    android:background="@drawable/bg_rond"
+                    android:contentDescription="@string/label_chaussures"
+                    android:padding="12dp"
+                    android:src="@drawable/ic_chaussures" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|start"
+                android:layout_margin="10dp"
+                android:text="@string/label_apercu"
+                android:textColor="@color/prune"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <EditText
+            android:id="@+id/etNomTenue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:autofillHints="none"
+            android:background="@drawable/bg_champ"
+            android:hint="@string/hint_nom_tenue"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_haut"
+            android:textColor="@color/texte_principal" />
+
+        <Spinner
+            android:id="@+id/spHaut"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_bas"
+            android:textColor="@color/texte_principal" />
+
+        <Spinner
+            android:id="@+id/spBas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_chaussures"
+            android:textColor="@color/texte_principal" />
+
+        <Spinner
+            android:id="@+id/spChaussures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Date et heure : un clic ouvre DatePickerDialog / TimePickerDialog -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_champ"
+                android:hint="@string/hint_choisir_date"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvHeure"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_champ"
+                android:hint="@string/hint_choisir_heure"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnEnregistrerTenue"
+            style="@style/BoutonPrincipal"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_enregistrer_tenue" />
+    </LinearLayout>
+</ScrollView>

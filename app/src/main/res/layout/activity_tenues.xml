@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : activity_tenues.xml
+ Description : Interface graphique de la liste des tenues créées (ListView)
+ Responsable(s) :
+ - EL OUARDI Salma
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_carte"
+        android:padding="12dp"
+        android:textColor="@color/prune"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/aide_tenues"
+        android:textColor="@color/texte_secondaire" />
+
+    <ListView
+        android:id="@+id/lvTenues"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_carte" />
+
+    <!-- Affiché automatiquement quand la liste est vide -->
+    <TextView
+        android:id="@+id/tvListeVide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="@string/liste_tenues_vide"
+        android:textColor="@color/texte_secondaire" />
+</LinearLayout>

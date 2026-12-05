@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : ic_chaussures.xml
+ Description : Icône d'une chaussure
+ Responsable(s) :
+ - EL OUARDI Salma
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/prune"
+        android:pathData="M2,16 V10 C2,9 3,8 4,8 H7 L9,11 C11,12 14,13 18,13.5 C20.5,13.8 22,15 22,17 V18 H2 Z M2,19 H22 V21 H2 Z" />
+</vector>

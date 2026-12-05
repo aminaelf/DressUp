@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : bg_bouton.xml
+ Description : Forme personnalisée (shape) : bouton arrondi prune
+ Responsable(s) :
+ - EL OUARDI Salma
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/prune" />
+    <corners android:radius="26dp" />
+</shape>

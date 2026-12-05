@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : DressUp
+ Fichier : strings.xml
+ Description : Tous les textes affichés dans l'application
+ Responsable(s) :
+ - EL FARISSI Amina
+ - EL MACHHABI Wissal
+ - EL OUARDI Salma
+-->
+<resources>
+    <string name="app_name">DressUp</string>
+    <string name="slogan">Ta garde-robe, tes tenues, ton style</string>
+
+    <!-- Titres des écrans (barre du haut) -->
+    <string name="titre_inscription">Inscription</string>
+    <string name="titre_accueil">Accueil</string>
+    <string name="titre_garde_robe">Ma garde-robe</string>
+    <string name="titre_ajout_vetement">Ajouter un vêtement</string>
+    <string name="titre_modifier_vetement">Modifier le vêtement</string>
+    <string name="titre_detail_vetement">Détail du vêtement</string>
+    <string name="titre_creation_tenue">Créer une tenue</string>
+    <string name="titre_tenues">Mes tenues</string>
+    <string name="titre_profil">Mon profil</string>
+
+    <!-- Connexion / inscription (Amina) -->
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_mot_de_passe">Mot de passe</string>
+    <string name="hint_confirmation">Confirmer le mot de passe</string>
+    <string name="hint_nom">Nom complet</string>
+    <string name="se_souvenir">Se souvenir de moi</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="lien_creer_compte">Pas encore de compte ? Créer un compte</string>
+    <string name="titre_creer_compte">Créer mon compte</string>
+    <string name="label_genre">Genre</string>
+    <string name="genre_femme">Femme</string>
+    <string name="genre_homme">Homme</string>
+    <string name="label_date_naissance">Date de naissance</string>
+    <string name="hint_choisir_date">Choisir une date</string>
+    <string name="hint_choisir_heure">Choisir une heure</string>
+    <string name="btn_inscrire">S\'inscrire</string>
+    <string name="msg_se_souvenir">Vous resterez connecté(e)</string>
+    <string name="msg_compte_cree">Compte créé (%1$s). Vous pouvez vous connecter !</string>
+
+    <!-- Profil (Amina) -->
+    <string name="label_nom">Nom</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_nb_vetements">Vêtements</string>
+    <string name="label_nb_tenues">Tenues</string>
+    <string name="btn_deconnexion">Se déconnecter</string>
+
+    <!-- Erreurs de saisie -->
+    <string name="erreur_email">Adresse e-mail invalide</string>
+    <string name="erreur_mot_de_passe">Au moins 4 caractères</string>
+    <string name="erreur_confirmation">Les mots de passe ne sont pas identiques</string>
+    <string name="erreur_champ_obligatoire">Ce champ est obligatoire</string>
+    <string name="erreur_date">Veuillez choisir votre date de naissance</string>
+    <string name="erreur_date_heure">Veuillez choisir la date et l\'heure</string>
+    <string name="erreur_vetements_manquants">Il faut au moins un haut, un bas et des chaussures dans la garde-robe</string>
+
+    <!-- Accueil et menu d'options (Salma) -->
+    <string name="bonjour_nom">Bonjour %1$s !</string>
+    <string name="question_accueil">Que voulez-vous porter aujourd\'hui ?</string>
+    <string name="stat_vetements">vêtements</string>
+    <string name="stat_tenues">tenues</string>
+    <string name="btn_ma_garde_robe">Ma garde-robe</string>
+    <string name="btn_creer_tenue">Créer une tenue</string>
+    <string name="btn_mes_tenues">Mes tenues</string>
+    <string name="menu_profil">Mon profil</string>
+    <string name="menu_a_propos">À propos</string>
+    <string name="menu_deconnexion">Se déconnecter</string>
+
+    <!-- Garde-robe (Wissal) -->
+    <string name="label_filtre">Catégorie :</string>
+    <string name="nb_vetements_affiches">%1$d vêtement(s) affiché(s)</string>
+    <string name="msg_rotation">Écran recréé après rotation, filtre conservé : %1$s</string>
+
+    <!-- Ajout / modification d'un vêtement (Wissal) -->
+    <string name="hint_nom_vetement">Nom du vêtement (ex : Jean droit)</string>
+    <string name="hint_marque">Marque</string>
+    <string name="label_categorie">Catégorie</string>
+    <string name="label_couleur">Couleur</string>
+    <string name="label_saison">Saison</string>
+    <string name="label_occasions">Occasions</string>
+    <string name="saison_ete">Été</string>
+    <string name="saison_hiver">Hiver</string>
+    <string name="saison_toutes">Toutes saisons</string>
+    <string name="occasion_travail">Travail</string>
+    <string name="occasion_soiree">Soirée</string>
+    <string name="occasion_sport">Sport</string>
+    <string name="occasion_decontracte">Décontracté</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="sans_marque">Sans marque</string>
+    <string name="aucune">Aucune</string>
+    <string name="msg_vetement_ajoute">Vêtement ajouté à la garde-robe</string>
+    <string name="msg_vetement_modifie">Vêtement modifié</string>
+
+    <!-- Détail d'un vêtement (Wissal) -->
+    <string name="detail_categorie">Catégorie : %1$s</string>
+    <string name="detail_couleur">Couleur : %1$s</string>
+    <string name="detail_saison">Saison : %1$s</string>
+    <string name="detail_occasions">Occasions : %1$s</string>
+    <string name="btn_options">Options</string>
+    <string name="popup_modifier">Modifier</string>
+    <string name="popup_supprimer">Supprimer</string>
+    <string name="msg_vetement_supprime">Vêtement supprimé</string>
+
+    <!-- Création et liste des tenues (Salma) -->
+    <string name="label_apercu">Aperçu</string>
+    <string name="label_haut">Haut</string>
+    <string name="label_bas">Bas</string>
+    <string name="label_chaussures">Chaussures</string>
+    <string name="hint_nom_tenue">Nom de la tenue (ex : Tenue de bureau)</string>
+    <string name="btn_enregistrer_tenue">Enregistrer la tenue</string>
+    <string name="aide_tenues">Appuyez sur une tenue pour la voir, appui long pour la supprimer.</string>
+    <string name="liste_tenues_vide">Aucune tenue pour le moment</string>
+    <string name="msg_tenue_ajoutee">Nouvelle tenue ajoutée : %1$s</string>
+    <string name="msg_tenue_supprimee">Tenue supprimée</string>
+    <string name="composition_tenue">Haut : %1$s\nBas : %2$s\nChaussures : %3$s\n\nPrévue le %4$s à %5$s</string>
+
+    <!-- Boîtes de dialogue -->
+    <string name="dialog_a_propos_titre">À propos de DressUp</string>
+    <string name="dialog_a_propos_message">DressUp vous aide à gérer votre garde-robe et à créer vos tenues.\n\nProjet Android – EMSI 2026-2027\nAmina EL FARISSI, Wissal EL MACHHABI, Salma EL OUARDI</string>
+    <string name="dialog_deconnexion_titre">Déconnexion</string>
+    <string name="dialog_deconnexion_message">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="dialog_suppression_titre">Suppression</string>
+    <string name="dialog_suppression_message">Voulez-vous vraiment supprimer « %1$s » ?</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="ok">OK</string>
+    <string name="supprimer">Supprimer</string>
+
+    <!-- Descriptions des images (accessibilité) -->
+    <string name="desc_logo">Logo de DressUp</string>
+    <string name="desc_image_vetement">Image du vêtement</string>
+    <string name="desc_ajouter">Ajouter un vêtement</string>
+
+    <!-- Listes utilisées par les Spinner -->
+    <string-array name="categories">
+        <item>Haut</item>
+        <item>Bas</item>
+        <item>Chaussures</item>
+        <item>Accessoire</item>
+    </string-array>
+
+    <string-array name="filtre_categories">
+        <item>Toutes</item>
+        <item>Haut</item>
+        <item>Bas</item>
+        <item>Chaussures</item>
+        <item>Accessoire</item>
+    </string-array>
+
+    <string-array name="couleurs">
+        <item>Blanc</item>
+        <item>Noir</item>
+        <item>Gris</item>
+        <item>Beige</item>
+        <item>Bleu</item>
+        <item>Rose</item>
+        <item>Rouge</item>
+        <item>Bordeaux</item>
+        <item>Vert</item>
+        <item>Marron</item>
+        <item>Jaune</item>
+    </string-array>
+</resources>
